@@ -21,6 +21,10 @@
   "proj5_desc": "Interactive application for comparing Pokémon attributes through tables and charts. Fetches data from the PokéAPI and displays stat differences and visualizations to make comparisons easier.",
   "proj5_tags": ["Python", "Streamlit", "Pandas", "Matplotlib", "PokéAPI"],
 
+  "proj6_title": "Grade Tracker",
+  "proj6_desc": "Interactive Streamlit dashboard that extracts academic records from SIGAA (UFS) PDFs, tracks GPA metrics, and simulates required grades to pass with interactive charts.",
+  "proj6_tags": ["Python", "Streamlit", "Pdfplumber", "Pandas", "Plotly"],
+
   "professional_title": "Professional Career",
   "job1_title": "No Professional Experience",
   "job1_company": "2026",
