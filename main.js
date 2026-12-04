@@ -55,6 +55,17 @@ function App() {
       hasCodeLink: true,
     },
     {
+      id: 6,
+      titleKey: "proj6_title",
+      descKey: "proj6_desc",
+      tagsKey: "proj6_tags",
+      image: "./assets/project6.png",
+      projectUrl: "https://aapuradornotasufs.streamlit.app/",
+      codeUrl: "https://github.com/kayobass/apurador-notas",
+      hasProjectLink: true,
+      hasCodeLink: true,
+    },
+    {
       id: 4,
       titleKey: "proj4_title",
       descKey: "proj4_desc",

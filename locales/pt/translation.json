@@ -21,6 +21,10 @@
   "proj5_desc": "Aplicação interativa que permite comparar atributos de diferentes Pokémon por meio de tabelas e gráficos. Consome dados da PokéAPI e apresenta diferenças de status e visualizações para facilitar a análise.",
   "proj5_tags": ["Python", "Streamlit", "Pandas", "Matplotlib", "PokéAPI"],
 
+  "proj6_title": "Apurador de Notas",
+  "proj6_desc": "Painel interativo em Streamlit que extrai dados do PDF de notas do SIGAA (UFS), calcula médias e simula quanto falta para passar com gráficos interativos.",
+  "proj6_tags": ["Python", "Streamlit", "pdfplumber", "Pandas", "Plotly"],
+
   "professional_title": "Carreira Profissional",
 
   "job1_title": "Nenhuma Experiência Profissional",
