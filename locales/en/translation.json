@@ -5,10 +5,6 @@
 
   "projects_title": "Projects",
 
-  "proj1_title": "Guess the Country",
-  "proj1_desc": "An interactive game where the player tries to guess a secret country using progressive hints. Features both a terminal and a web version.",
-  "proj1_tags": ["Python", "HTML/CSS", "JavaScript", "API"],
-
   "proj2_title": "Instagram Engagement Analysis",
   "proj2_desc": "An exploratory analysis of a brand's Instagram posts, evaluating content formats, tags, and strategic combinations to identify what drives likes and comments.",
   "proj2_tags": ["Python", "Pandas"],

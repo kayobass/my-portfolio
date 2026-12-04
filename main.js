@@ -78,17 +78,6 @@ function App() {
       hasCodeLink: true,
     },
     {
-      id: 1,
-      titleKey: "proj1_title",
-      descKey: "proj1_desc",
-      tagsKey: "proj1_tags",
-      image: "./assets/project1.png",
-      projectUrl: "https://kayobass.github.io/guess-country/",
-      codeUrl: "https://github.com/kayobass/guess-country",
-      hasProjectLink: true,
-      hasCodeLink: true,
-    },
-    {
       id: 3,
       titleKey: "proj3_title",
       descKey: "proj3_desc",
