@@ -186,7 +186,7 @@ function App() {
     },
     {
       name: "Instagram",
-      url: "https://www.instagram.com/kayobasss/",
+      url: "https://www.instagram.com/eukayobass/",
       icon: "📸",
     },
     {
